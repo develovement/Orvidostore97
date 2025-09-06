@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>OrvidoStore</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet"/>
+  <style>
+    @import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap");
+    body { font-family: "Montserrat", sans-serif; }
+    .active-tab { color: black; border-bottom: 2px solid black; }
+    .inactive-tab { color: gray; }
+  </style>
+</head>
+<body class="bg-white text-black">
+
+  <!-- Top bar -->
+  <div class="bg-black text-white text-center text-xs sm:text-sm font-semibold py-1">
+    <span class="underline">FREE JIBBITZ!</span> – ON ALL ORDERS
+  </div>
+
+  <!-- Header -->
+  <header class="flex items-center border-b border-gray-200 py-3 px-4">
+    <!-- Bagian kiri: tombol garis 3 + logo -->
+    <div class="flex items-center space-x-2">
+      <!-- HAPUS tombol bawaan template, pakai ini aja -->
+      <button class="text-2xl">
+        <i class="fas fa-bars"></i>
+      </button>
+      <img src="ORVIDO LOGO.PNG" alt="crocs logo" class="h-8 sm:h-10 object-contain"/>
+    </div>
+
+    <!-- Bagian kanan: navigasi -->
+    <nav class="flex space-x-6 text-sm sm:text-base font-semibold ml-auto">
+      <button id="nav-home" class="active-tab">Home</button>
+      <button id="nav-sandals" class="inactive-tab">Sandals</button>
+    </nav>
+  </header>
+
+  <!-- HOME SECTION -->
+  <section id="home-section" class="p-6">
+    <h1 class="text-2xl font-bold mb-4">Welcome to OrvidoStore</h1>
+    <p class="text-gray-600 mb-6">Temukan Style Crocs & produk pilihan lain dengan mudah. Klik tombol di bawah untuk belanja langsung!</p>
+    <div class="grid grid-cols-2 gap-4 mt-6 w-full max-w-md mx-auto">
+      <div class="flex flex-wrap gap-4">
+        <a href="https://shopee.co.id/orvido97?entryPoint=ShopBySearch&searchKeyword=orvido" target="_blank" 
+           class="bg-orange-500 text-white px-5 py-2 rounded-lg hover:bg-orange-600">Shopee</a>
+        <a href="https://api.whatsapp.com/send?phone=628563333560&text=Hallo%20mimin%20orvido!%20Aku%20mau%20cari%20sendal%20crocs%20%20" target="_blank" 
+           class="bg-green-600 text-white px-5 py-2 rounded-lg hover:bg-green-700">wawa mimin</a>
+        <a href="https://www.tiktok.com/@orvido97?_t=ZS-8zRmCDTYZMI&_r=1" target="_blank" 
+           class="bg-black text-white px-5 py-2 rounded-lg hover:bg-gray-900">TikTok</a>
+        <a href="https://www.instagram.com/orvidostore1997?igsh=MjBxajIyNjltdXAz" target="_blank" 
+           class="bg-pink-500 text-white px-5 py-2 rounded-lg hover:bg-pink-600">Instagram</a>
+      </div>
+
+      <!-- Carousel -->
+        <div class="relative w-full max-w-3xl mx-auto overflow-hidden rounded-xl shadow-lg">
+          <div id="carousel" class="flex transition-transform duration-700 ease-in-out">
+            <!-- Slide 1 -->
+            <div class="w-full flex-shrink-0">
+              <img src="gambar 1.jpeg" 
+                   class="w-full" alt="Promo Shopee">
+            </div>
+            <!-- Slide 2 -->
+            <div class="w-full flex-shrink-0">
+              <img src="gambar 2.jpeg" 
+                   class="w-full" alt="Promo WA">
+            </div>
+            <!-- Slide 3 -->
+            <div class="w-full flex-shrink-0">
+              <img src="gambar 3.jpeg" 
+                   class="w-full" alt="Promo TikTok">
+            </div>
+            <!-- Slide 4 -->
+            <div class="w-full flex-shrink-0">
+              <img src="gambar 4.jpeg" 
+                   class="w-full" alt="Promo IG">
+            </div>
+            <!-- Slide 5 -->
+            <div class="w-full flex-shrink-0">
+              <img src="gambar 5.jpeg" 
+                   class="w-full" alt="Promo IG">
+            </div>
+          </div>
+        </div>
+
+      <!-- Script Auto Slide -->
+      <script>
+        const carousel = document.getElementById("carousel");
+        let index = 0;
+
+        setInterval(() => {
+          index = (index + 1) % 4; // jumlah slide = 4
+          carousel.style.transform = `translateX(-${index * 100}%)`;
+        }, 3000); // ganti setiap 3 detik
+      </script>
+    </div>
+  </section>
+
+  <!-- SANDALS SECTION -->
+  <section id="sandals-section" class="hidden px-4 py-6">
+    <h1 class="text-xl font-semibold mb-4">SANDALS (14 Results)</h1>
+    <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">
+
+
+      <!-- Product 1 -->
+      <a href="https://shopee.co.id/Crocs-Besic-clasic-i.1513784100.27683674446" 
+         target="_blank" 
+         class="block">
+      <article class="border border-gray-200 rounded-md bg-white hover:shadow-md">
+        <div class="relative">
+          <button class="absolute top-2 left-2 text-lg text-gray-500 hover:text-black">
+            <i class="far fa-heart"></i>
+          </button>
+          <div class="absolute top-2 right-2 bg-green-600 text-white text-[10px] font-bold px-2 py-[2px] rounded">
+            BEST SELLER
+          </div>
+          <img src="basic clasic.jpeg" 
+               alt="Crocs basic clasic Clog" 
+               class="object-contain w-full h-36 sm:h-44 p-4"/>
+        </div>
+        <div class="px-3 pb-4 text-center">
+          <p class="text-base font-bold">Etalase 1</p>
+          <p class="text-sm leading-tight mb-1"> Style Crocs Basic Classic Unisex Clog - Multi</p>
+          <p class="text-base font-bold">Rp 250.000</p>
+        </div>
+      </article>
+      </a>
+
+      <!-- Product 2 mega -->
+     <a href="https://shopee.co.id/Crocs-Mega-crush-i.1513784100.28833681175"
+         target="_blank"
+         class="block">
+      <article class="border border-gray-200 rounded-md bg-white hover:shadow-md">
+        <div class="relative">
+          <button class="absolute top-2 left-2 text-lg text-gray-500 hover:text-black">
+            <i class="far fa-heart"></i>
+          </button>
+          <div class="absolute top-2 right-2 bg-green-600 text-white text-[10px] font-bold px-2 py-[2px] rounded">
+            BEST SELLER
+          </div>
+          <img src="mega crush.jpeg" 
+               alt="Crocs mega crush Sandal" 
+               class="object-contain w-full h-36 sm:h-44 p-4"/>
+        </div>
+        <div class="px-3 pb-4 text-center">
+          <p class="text-base font-bold">Etalase 2</p>
+          <p class="text-sm leading-tight mb-1">Style Crocs Mega Crush Unisex - Multi</p>
+          <p class="text-sm font-bold line-through text-gray-500">Rp 1,555,000</p>
+          <p class="text-base font-bold text-red-600">Rp 450.000 <span class="text-black">(-84%)</span></p>
+        </div>
+      </article>
+     </a>
+
+      <!-- Product 3 clasic crush-->
+      <a href="https://shopee.co.id/Crocs-Clasic-Crush-Clog-Sandal-Nyaman-Dan-Enteng-i.1513784100.27337228471" 
+         target="_blank" 
+         class="block">
+      <article class="border border-gray-200 rounded-md bg-white hover:shadow-md">
+        <div class="relative">
+          <button class="absolute top-2 left-2 text-lg text-gray-500 hover:text-black">
+            <i class="far fa-heart"></i>
+          </button>
+          <div class="absolute top-2 right-2 bg-green-600 text-white text-[10px] font-bold px-2 py-[2px] rounded">
+            BEST SELLER
+          </div>
+          <img src="crush clog.jpeg" 
+               alt="Crocs Clasic Crush Clog" 
+               class="object-contain w-full h-36 sm:h-44 p-4"/>
+        </div>
+        <div class="px-3 pb-4 text-center">
+          <p class="text-base font-bold">Etalase 3</p>
+          <p class="text-sm leading-tight mb-1">Style Crocs Clasic Crush Clog - Women</p>
+          <p class="text-base font-bold">Rp 350.000</p>
+        </div>
+      </article>
+      </a>
+
+      <!-- Product 4 -->
+      <a href="https://shopee.co.id/Crocs-Platform-Clog-Wanita-EVA-Ringan-Stylish-i.1513784100.28334678664" 
+         target="_blank" 
+         class="block">
+      <article class="border border-gray-200 rounded-md bg-white hover:shadow-md">
+        <div class="relative">
+          <button class="absolute top-2 left-2 text-lg text-gray-500 hover:text-black">
+            <i class="far fa-heart"></i>
+          </button>
+          <img src="platform.jpeg" 
+               alt="Crocs platform Clog" 
+               class="object-contain w-full h-36 sm:h-44 p-4"/>
+        </div>
+        <div class="px-3 pb-4 text-center">
+          <p class="text-base font-bold">Etalase 4</p>
+          <p class="text-sm leading-tight mb-1">Style Crocs Platform Clog - Multi</p>
+          <p class="text-base font-bold">Rp 320.000</p>
+        </div>
+      </article>
+      </a>
+
+      <!-- Product 5 shimer -->
+      <a href="https://shopee.co.id/Crocs-clasic-crush-clog-shimer-i.1513784100.26985940587" 
+         target="_blank" 
+         class="block">
+      <article class="border border-gray-200 rounded-md bg-white hover:shadow-md">
+        <div class="relative">
+          <button class="absolute top-2 left-2 text-lg text-gray-500 hover:text-black">
+            <i class="far fa-heart"></i>
+          </button>
+          <div class="absolute top-2 right-2 bg-red-600 text-white text-[10px] font-bold px-2 py-[2px] rounded">
+            UNLIMITED
+          </div>
+          <img src="shimer.jpg" 
+               alt="Crocs platform Clog" 
+               class="object-contain w-full h-36 sm:h-44 p-4"/>
+        </div>
+        <div class="px-3 pb-4 text-center">
+          <p class="text-base font-bold">Etalase 5</p>
+          <p class="text-sm leading-tight mb-1">Style Crocs Clasic Crush Shimer Pink - Multi</p>
+          <p class="text-base font-bold">Rp 365.000</p>
+        </div>
+      </article>
+      </a>
+
+      <!-- Product 6 -->
+      <a href="https://shopee.co.id/Crocs-Baya-Platform-Nyaman-Ringan-Berkualitas-i.1513784100.40405454885" 
+         target="_blank" 
+         class="block">
+      <article class="border border-gray-200 rounded-md bg-white hover:shadow-md">
+        <div class="relative">
+          <button class="absolute top-2 left-2 text-lg text-gray-500 hover:text-black">
+            <i class="far fa-heart"></i>
+          </button>
+          <img src="baya platform.jfif" 
+               alt="Crocs platform Clog" 
+               class="object-contain w-full h-36 sm:h-44 p-4"/>
+        </div>
+        <div class="px-3 pb-4 text-center">
+          <p class="text-base font-bold">Etalase 6</p>
+          <p class="text-sm leading-tight mb-1">Style Crocs baya Platform Clog - Multi</p>
+          <p class="text-base font-bold">Rp 330.000</p>
+        </div>
+      </article>
+      </a>
+
+      <!-- Product 7 -->
+      <a href="https://shopee.co.id/Crocs-Bae-clog-w-i.1513784100.23565261949" 
+         target="_blank" 
+         class="block">
+      <article class="border border-gray-200 rounded-md bg-white hover:shadow-md">
+        <div class="relative">
+          <button class="absolute top-2 left-2 text-lg text-gray-500 hover:text-black">
+            <i class="far fa-heart"></i>
+          </button>
+          <img src="bae clog.jpeg" 
+               alt="Crocs platform Clog" 
+               class="object-contain w-full h-36 sm:h-44 p-4"/>
+        </div>
+        <div class="px-3 pb-4 text-center">
+          <p class="text-base font-bold">Etalase 7</p>
+          <p class="text-sm leading-tight mb-1">Style Crocs Bae Clog - Multi</p>
+          <p class="text-base font-bold">Rp 350.000</p>
+        </div>
+      </article>
+      </a>
+
+      <!-- Product 8 -->
+      <a href="https://shopee.co.id/Crocs-Bella-clog-i.1513784100.25894488250" 
+         target="_blank" 
+         class="block">
+      <article class="border border-gray-200 rounded-md bg-white hover:shadow-md">
+        <div class="relative">
+          <button class="absolute top-2 left-2 text-lg text-gray-500 hover:text-black">
+            <i class="far fa-heart"></i>
+          </button>
+          <img src="bella clog.jpeg" 
+               alt="Crocs platform Clog" 
+               class="object-contain w-full h-36 sm:h-44 p-4"/>
+        </div>
+        <div class="px-3 pb-4 text-center">
+          <p class="text-base font-bold">Etalase 8</p>
+          <p class="text-sm leading-tight mb-1">Style Crocs Bella Clog - Multi</p>
+          <p class="text-base font-bold">Rp 370.000</p>
+        </div>
+      </article>
+      </a>
+
+      <!-- Product 9 -->
+      <a href="https://shopee.co.id/Crocs-Loopy-Clasic-Sandal-Nyaman-Dan-Ringan-i.1513784100.43355155124" 
+         target="_blank" 
+         class="block">
+      <article class="border border-gray-200 rounded-md bg-white hover:shadow-md">
+        <div class="relative">
+          <button class="absolute top-2 left-2 text-lg text-gray-500 hover:text-black">
+            <i class="far fa-heart"></i>
+          </button>
+          <img src="loopy.jpeg" 
+               alt="loopy Colab" 
+               class="object-contain w-full h-36 sm:h-44 p-4"/>
+        </div>
+        <div class="px-3 pb-4 text-center">
+          <p class="text-base font-bold">Etalase 9</p>
+          <p class="text-sm leading-tight mb-1">Style Crocs Loopy series colab - Multi</p>
+          <p class="text-base font-bold">Rp 400.000</p>
+        </div>
+      </article>
+      </a>
+
+      <!-- Product 10 -->
+      <a href="https://shopee.co.id/Sandal-Crocs-Klasik-Batman-Nyaman-Dan-Keren-i.1513784100.26786671855" 
+         target="_blank" 
+         class="block">
+      <article class="border border-gray-200 rounded-md bg-white hover:shadow-md">
+        <div class="relative">
+          <button class="absolute top-2 left-2 text-lg text-gray-500 hover:text-black">
+            <i class="far fa-heart"></i>
+          </button>
+          <img src="batman.jpeg" 
+               alt="batman Colab" 
+               class="object-contain w-full h-36 sm:h-44 p-4"/>
+        </div>
+        <div class="px-3 pb-4 text-center">
+          <p class="text-base font-bold">Etalase 10</p>
+          <p class="text-sm leading-tight mb-1">Style Crocs Batman series colab - Multi</p>
+          <p class="text-base font-bold">Rp 435.000</p>
+        </div>
+      </article>
+      </a>
+
+      <!-- Product 11 -->
+      <a href="https://shopee.co.id/Crocs-geometri-U-i.1513784100.25494140311" 
+         target="_blank" 
+         class="block">
+      <article class="border border-gray-200 rounded-md bg-white hover:shadow-md">
+        <div class="relative">
+          <button class="absolute top-2 left-2 text-lg text-gray-500 hover:text-black">
+            <i class="far fa-heart"></i>
+          </button>
+          <img src="geometry.jpg" 
+               alt="geometry Colab" 
+               class="object-contain w-full h-36 sm:h-44 p-4"/>
+        </div>
+        <div class="px-3 pb-4 text-center">
+          <p class="text-base font-bold">Etalase 11</p>
+          <p class="text-sm leading-tight mb-1">Style  Crocs geometry clasic - Multi</p>
+          <p class="text-base font-bold">Rp 280.000</p>
+        </div>
+      </article>
+      </a>
+      
+    </div>
+  </section>
+
+  
+  <!-- Footer -->
+  <footer class="text-center py-6 text-gray-500 text-sm border-t border-gray-200">
+    &copy; 2025 OrvidoStore97. All rights reserved.
+  </footer>
+
+  <!-- Script -->
+  <script>
+    const homeBtn = document.getElementById("nav-home");
+    const sandalsBtn = document.getElementById("nav-sandals");
+    const homeSection = document.getElementById("home-section");
+    const sandalsSection = document.getElementById("sandals-section");
+
+    homeBtn.addEventListener("click", () => {
+      homeSection.classList.remove("hidden");
+      sandalsSection.classList.add("hidden");
+      homeBtn.classList.add("active-tab");
+      homeBtn.classList.remove("inactive-tab");
+      sandalsBtn.classList.remove("active-tab");
+      sandalsBtn.classList.add("inactive-tab");
+    });
+
+    sandalsBtn.addEventListener("click", () => {
+      sandalsSection.classList.remove("hidden");
+      homeSection.classList.add("hidden");
+      sandalsBtn.classList.add("active-tab");
+      sandalsBtn.classList.remove("inactive-tab");
+      homeBtn.classList.remove("active-tab");
+      homeBtn.classList.add("inactive-tab");
+    });
+  </script>
+</body>
+</html>
